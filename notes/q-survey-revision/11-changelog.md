@@ -12,6 +12,37 @@ commit hash that introduced it.
 
 ---
 
+## v0.26 — 2026-11-21 — Editorial-review rounds on the Colby repo (21pp + 11pp supp)
+
+Work since v0.25 happened in `colbyziyuwang/classic_q_learning`, branch
+`alp/meeting-prep` (not this repo). This entry bundles the sessions of
+2026-10-24, 2026-10-31 and 2026-11-21. Final commit there: `8b4912f`.
+
+- ⊕ **Main-text restructure (Oct 24)** — §II weakness framework, §III
+  search description, §IV overview cut to ~400 words, per-axis tables
+  out of the main text; 34 refuted claims and the bibliography fixed.
+- ⊘ **§IV.I continuous control (Oct 31)** — condensed section in the
+  four-part template with 18 verified bib entries.
+- ⊕ **Single literature cutoff, 31 Oct 2026 (Nov 21)** — update pass
+  over 15 May–31 Oct 2026 documented in §III and S1; 14 papers from it
+  cited in the main text. Report:
+  `draft-tai/research/literature-sweep-2026-05-15-to-2026-10-31.md`.
+- ⊕ **Supplement cut to four sections (Nov 21)** — S2 (method-type
+  index), S5 (notation/proofs) and S7 (comparison tables) removed per
+  the 4 Nov supplementary review; remaining sections renumbered S1–S4.
+- ✓ **S1 prior surveys verified** — bib entries corrected (placeholder
+  author on the distribution-shift survey, Urtans venue, Boppiniti,
+  Klein year); novelty sentence now names its precedents.
+- ✓ **S2 Atari verified** — 256 cells checked against the source
+  papers; 4 wrong-column cells fixed (closes F-10); protocol table and
+  analysis added.
+- ✓ **S3 repositories verified** — 126 cells checked against the
+  libraries; matrix rebuilt with named/configurable/not-found marks, 32
+  rows by weakness, snapshot 31 Oct 2026 (closes F-11). §VII/§VIII
+  counts corrected (eleven methods absent from all six, not seven;
+  Tianshou does ship offline RL).
+- **PDFs:** main.pdf 21 pages (238 KB), supplement.pdf 11 pages (99 KB).
+
 ## v0.25 — 2026-05-30 — Sync all planning/reasoning docs to current state
 
 Only the changelog and the compression ledger had kept pace with the
