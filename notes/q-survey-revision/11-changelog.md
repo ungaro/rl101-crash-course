@@ -12,6 +12,25 @@ commit hash that introduced it.
 
 ---
 
+## v0.27 — 2026-11-28 — n-step fix, weakness map as Fig. 1 (21pp + 9pp supp)
+
+Work in `colbyziyuwang/classic_q_learning`, branch `alp/meeting-prep`,
+sessions of 2026-11-26 and 2026-11-28. Pushed at `b793d67`.
+
+- ⊕ **PR #3 (Blaz) merged** (`6d48c69`) — S4 artifact check, supplement
+  layout, orphaned symbols; distributional methods retagged W4 in the
+  S2 Atari analysis.
+- ✓ **n-step Q truncation fix** (`dd88e50`) — the n-step learner now
+  bootstraps when an episode is cut off by the time limit. 100-seed
+  rerun: the other learners and the oracle are bit-identical; n-step
+  moves to FrozenLake 0.531, Taxi 7.92, CliffWalking −27.0 (was 0.497,
+  7.93, −75.2). §VI and S4 updated.
+- ⊕ **Fig. 1, weakness map** (`905722f`) — Divya's diagram rebuilt as a
+  full-width TikZ figure in the §IV overview, replacing the two-column
+  W1–W8 table and adding a continuous-control row. Awaiting Colby's
+  confirmation, since he had asked to keep the table.
+- **PDFs:** main.pdf 21 pages, supplement.pdf 9 pages.
+
 ## v0.26 — 2026-11-21 — Editorial-review rounds on the Colby repo (21pp + 11pp supp)
 
 Work since v0.25 happened in `colbyziyuwang/classic_q_learning`, branch
