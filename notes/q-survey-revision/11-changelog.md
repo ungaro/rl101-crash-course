@@ -12,6 +12,35 @@ commit hash that introduced it.
 
 ---
 
+## v0.30 — 2026-12-12 — Final-round review fixes, third pass (21pp + 9pp supp)
+
+Same clone and branch as v0.28. Pushed at `b587155`.
+
+- ✓ **Old audit ledgers swept** — eleven findings that
+  `claims-verification.md` and `editorial-review-2026-10.md` had marked
+  as upheld were still in the text; nine fixed (Go-Explore "fully
+  solves", §VIII vs §IV.D on backup horizons, quantile-family and
+  normalized-Q open questions, DQN-on-Montezuma citation, Lin 1992 for
+  replay, supplement "Table III" → "Table II", stale S1 search terms,
+  FrozenLake oracle note). Left: §IV.K scope (Q-Transformer, in-context
+  methods) and per-row citations in S1/S2.
+- ✓ **Independent consistency read of both PDFs** — fixed: promises of
+  supplement content that does not exist, uncited tables (main III,
+  supplement V and VII), "eight axes" in §VII although W7 was not
+  audited, roadmap wording, date-floor rule in S1, Agent57 grouping
+  note, BDQ acronym, §VIII bullet names; about 300 words of repetition
+  cut (§IV opening, §III, §VII, §VIII).
+- ✓ **Claims in §IV.E, F, G, I, J, K and S2 checked against sources** —
+  corrected: three theory attributions in §IV.J (Watkins proof, Jin et
+  al. and CQL, distributional contraction scope), TD3 vs Double DQN,
+  V-Simba, SHARSA, resets, VLM Q-Learning, ShiQ, Q♯, QFIX, MA-Trace,
+  BEAR (support constraint), AWAC; S2 protocol table budgets and seed
+  statements (FQF, NoisyNet, PER, DQN 2013, Nature DQN, PSDRL). About
+  200 S2 score cells checked, none wrong.
+- ⚙ Table I columns in date order; `tsang_2002_vipi` deleted; three
+  bibliography rendering fixes.
+- **PDFs:** main.pdf 21 pages, supplement.pdf 9 pages.
+
 ## v0.29 — 2026-12-12 — Final-round review fixes, second pass (21pp + 9pp supp)
 
 Same clone and branch as v0.28. Pushed at `7d01fb5`.
