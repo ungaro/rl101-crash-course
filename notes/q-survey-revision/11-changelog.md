@@ -1,5 +1,9 @@
 # Q-Survey Revision Changelog
 
+> **Frozen at v0.30 (2026-12-12).** The changelog now lives next to the
+> paper: `draft-tai/CHANGELOG.md` in `colbyziyuwang/classic_q_learning`,
+> branch `alp/meeting-prep`. New entries go there, not here.
+
 Human-readable history of what the team added or changed in each
 working session. Versions are dated rather than semver-numbered since
 the manuscript is a single moving target rather than a released
