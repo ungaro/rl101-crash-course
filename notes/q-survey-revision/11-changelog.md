@@ -12,6 +12,34 @@ commit hash that introduced it.
 
 ---
 
+## v0.28 — 2026-12-12 — Final-round review fixes, first pass (21pp + 9pp supp)
+
+Work in a local clone of `colbyziyuwang/classic_q_learning` at
+`~/_ml/rl101/classic_q_learning`, branch `alp/meeting-prep`. Pushed at `50444a4`.
+Source: the four review documents in Colby's
+"Last Round" Drive folder (tracker items M01–M22, S01–S07, P01–P02).
+
+- ✓ **§VIII rewritten where stale (M21, M22)** — W7 is language and
+  sequence-model action spaces; §IV.E–H bullets match the body; §IV.I
+  added; the "methods excel by weakness" claim replaced by what §V and
+  §VI report; duplicate absent-method list removed; dead references
+  (§II.B, §III.A, Table VII, §V on compute scale) fixed; uncited frame
+  counts removed; ethics citations given bibliography entries.
+- ✓ **§VII and S3 synced (M19, S04)** — 20 named + 1 configurable-only
+  + 11 absent = 32 stated; DRQN moved from W7 to W8; Ape-X/R2D2 checked
+  against RLlib 2.59.0 and DQN Zoo `45061f4` (absent; RLlib 2.5.0 had
+  both); library trade-off wording softened.
+- ⚙ **Factual fixes** — abstract and Impact Statement evidence wording
+  (M01, M02); Table II/III references in §V (M16); Q♯ glyph (M13);
+  fabricated `chen_2022_offlinemulti` replaced by Yu et al. 2021;
+  QR-DQN cited for the Wasserstein-∞ contraction; CQL/IQL and IGM
+  wording in §IV.J; "can diverge" in §IV.H; Ape-X/R2D2 cited in §IV.D;
+  Taxi determinism and the CliffWalking −17 route in §VI.
+- **Still open for Alp:** M07/S01 (Urtans and Hafiz full texts), M17/S06
+  (availability statement for the script), P02 (integration of other
+  owners' edits).
+- **PDFs:** main.pdf 21 pages, supplement.pdf 9 pages.
+
 ## v0.27 — 2026-11-28 — n-step fix, weakness map as Fig. 1 (21pp + 9pp supp)
 
 Work in `colbyziyuwang/classic_q_learning`, branch `alp/meeting-prep`,
