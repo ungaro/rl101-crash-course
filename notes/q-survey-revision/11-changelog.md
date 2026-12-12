@@ -12,6 +12,36 @@ commit hash that introduced it.
 
 ---
 
+## v0.29 — 2026-12-12 — Final-round review fixes, second pass (21pp + 9pp supp)
+
+Same clone and branch as v0.28. Pushed at `7d01fb5`.
+
+- ✓ **Claims checked against primary sources** — corrected: EBQL
+  ensemble description, flickering-Pong citation, Rainbow ablation
+  ordering, "three-step sweet spot", non-crossing quantiles (now cited,
+  Zhou et al. 2020), Peng's Q(λ) vs the n-step target, MeDQN vs EWC,
+  Guo 2015 (iterative rewriting). Confirmed as written: DDQL 47/57,
+  MeDQN tenfold, FQF 20% slower, PQN 50×, method years.
+- ⊕ **Reclassified** — Munchausen DQN moved from "Normalization" to a
+  regularization family with MeDQN (§IV.H and Fig. 1); Q-shaping removed
+  from §IV.K.
+- ✓ **Urtans 2018 and Hafiz 2023 read in full (M07, S01)** — S1.4 rows
+  and text rewritten; Table I: Hafiz per-method row ○ → partial; prose
+  in §I, §III and §IV no longer says all prior surveys group by type.
+- ✓ **SARSA −79.9 on CliffWalking explained (M18)** — 13 of 100 seeds
+  end in a looping greedy policy scored at the 500-step cap; caused by
+  α = 0.5, not undertraining (α = 0.1 gives −17 on all seeds). §VI and
+  S4 state the breakdown; `scripts/cliffwalking_breakdown.py` added.
+  Protocol not changed.
+- ⚙ **Bibliography** — arXiv IDs now print for 48 preprint entries;
+  about 20 entries corrected against arXiv/Crossref/OpenReview; zero
+  BibTeX warnings. `tsang_2002_vipi` (uncited) could not be found.
+- ⚙ **Other** — §I trims and citations (M03, M04); W4 rationale (M05);
+  Table I row and legend (M08); game grouping stated as an assumption
+  (M16); training settings in §VI; Fig. 1 legible in greyscale (M20);
+  QFIX and CBDQ naming; §VIII trimmed to hold 21 pages.
+- **PDFs:** main.pdf 21 pages (last page full), supplement.pdf 9 pages.
+
 ## v0.28 — 2026-12-12 — Final-round review fixes, first pass (21pp + 9pp supp)
 
 Work in a local clone of `colbyziyuwang/classic_q_learning` at
